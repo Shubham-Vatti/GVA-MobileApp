@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1749027751",
+    "project_id": "garudavegaassociates-b1ac6",
+    "storage_bucket": "garudavegaassociates-b1ac6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1749027751:android:3bcacffe8272f63e028482",
+        "android_client_info": {
+          "package_name": "com.garudavegaassociates"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1749027751-pqgpgu3i9d52csirkoqarknejav3fhth.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.garudavegaassociates",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "1749027751-20uqp6he21biism7v7k97k8vcgqm31je.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYVveQK7ZDEtPPsR-7u0QNb9dNcxuTVHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1749027751-20uqp6he21biism7v7k97k8vcgqm31je.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
